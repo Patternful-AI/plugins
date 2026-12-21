@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Posters, Logos & Flyers"
+  short_description: "Posters, logos, flyers, menus and vector art"
+  default_prompt: "Use $patternful-graphic-design to make a poster for our spring market on April 12."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

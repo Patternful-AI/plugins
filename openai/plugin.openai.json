@@ -1,0 +1,126 @@
+{
+  "name": "patternful",
+  "version": "0.2.0",
+  "keywords": [
+    "ai image generator",
+    "image generation",
+    "image editing",
+    "ai video generator",
+    "video generation",
+    "image to video",
+    "product photography",
+    "product videos",
+    "ugc ads",
+    "video ads",
+    "static ads",
+    "mockups",
+    "print on demand",
+    "seamless patterns",
+    "surface pattern design",
+    "virtual try on",
+    "ghost mannequin",
+    "background removal",
+    "upscaling",
+    "posters",
+    "logo design",
+    "thumbnails",
+    "headshots",
+    "interior design",
+    "ecommerce"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Patternful",
+        "shortDescription": "Product photos, mockups, patterns & video",
+        "longDescription": "Make product photos, mockups, seamless patterns, ads and short videos without leaving your AI assistant. Turn a product photo into a studio packshot, a lifestyle set, a store listing image or a product video ad; put a design on real product mockups; generate seamless repeating patterns for fabric and print-on-demand and finish them print-ready; make UGC-style video ads, posters, logos, thumbnails and headshots; edit photos (background, lighting, camera angle, upscaling); add a voiceover, music, sound effects and captions, and trim, resize and join clips. Dozens of image and video models through one Patternful account. Sign in to Patternful when the plugin asks.",
+        "developerName": "Patternful",
+        "category": "Creativity",
+        "capabilities": [
+          "Product photoshoots and store listing images",
+          "Product video ads from one photo",
+          "UGC-style video ads",
+          "Mockups of a design on real products",
+          "Seamless repeating patterns, print-ready",
+          "Virtual try-on and ghost mannequin",
+          "Posters, logos, flyers and vector art",
+          "Thumbnails and headshots",
+          "Photo editing: background, light, angle, upscaling",
+          "Text to video and image to video",
+          "Image generation with dozens of models",
+          "Voiceovers, music and sound effects",
+          "Captions, trims, resizes and joins for video"
+        ],
+        "websiteURL": "https://patternful.ai",
+        "privacyPolicyURL": "https://patternful.ai/privacy",
+        "termsOfServiceURL": "https://patternful.ai/terms",
+        "defaultPrompt": [
+          "Turn this product photo into five lifestyle shots for my store.",
+          "Make a seamless watercolour lemon pattern for fabric, ready to print.",
+          "Animate this product photo into a 5-second vertical clip."
+        ],
+        "supportURL": "https://patternful.ai/contact",
+        "brandColor": "#6D28D9",
+        "brandColorDark": "#8B5CF6",
+        "composerIcon": "./assets/composer-icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/patternful-setup/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "A product photoshoot from one photo, as one set. Uses image credits.",
+              "prompt": "Turn this product photo into three lifestyle shots for my Etsy shop.",
+              "tools_triggered": "find_workflows, get_workflow, import_media or get_upload_url and confirm_upload, search_examples when a scene template fits, estimate_generation, create_marketing_images, check_job when needed",
+              "expected_behavior": "Gives one price for the whole set and waits for a go-ahead, then shows three images of the same product, its shape, colour and lettering kept, in three scenes."
+            },
+            {
+              "description": "A seamless pattern from a prompt. Uses image credits.",
+              "prompt": "Make a seamless pattern of watercolour lemons on cream for fabric.",
+              "tools_triggered": "find_workflows, get_workflow, generate_pattern, check_job when needed",
+              "expected_behavior": "Says the price before running, then shows four tiles that repeat without a visible seam, each with its link in the user's library."
+            },
+            {
+              "description": "A design put on a product mockup. Uses image credits, priced by the chosen template (a few templates are free).",
+              "prompt": "Put this logo on a tote bag mockup.",
+              "tools_triggered": "find_workflows, get_workflow, import_media or get_upload_url and confirm_upload, search_examples (tool_id mockup-generator, \"tote\"), create_mockup",
+              "expected_behavior": "Offers a few tote templates to choose from, says the chosen one's price, then shows the logo placed on the tote's print area, not stretched."
+            },
+            {
+              "description": "A UGC-style video ad from a product photo. Uses video credits; in Review mode a run above the user's approval threshold is not charged until they approve it.",
+              "prompt": "Make a UGC-style video ad for this skincare bottle.",
+              "tools_triggered": "find_workflows, get_workflow, import_media or get_upload_url and confirm_upload, search_examples (tool_id ugc-ads) when choosing a template, estimate_generation, check_approval when the run needs a go-ahead, create_ugc_ad, check_job",
+              "expected_behavior": "Says the price first and waits for a yes. If the run needs a go-ahead (Review mode, above the user's threshold), it asks for the approval link, gives it and waits with check_approval, then runs; otherwise it starts once the user agrees. Delivers a playable clip of a person talking about the product, the bottle kept as it is."
+            },
+            {
+              "description": "The balance and today's spending. No credits used.",
+              "prompt": "How many Patternful credits do I have left?",
+              "tools_triggered": "get_credits_balance",
+              "expected_behavior": "States the balance and today's spending. Nothing is generated or charged."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Written copy only; \"Instagram\" sounds like media, but no picture or video is asked for.",
+              "prompt": "Write three Instagram captions for my candle shop."
+            },
+            {
+              "description": "A question, not a generation: the user wants an answer, not a file.",
+              "prompt": "What size should an Etsy listing photo be?"
+            },
+            {
+              "description": "Finding an existing stock photo. Patternful makes and edits media; it does not search stock photo libraries.",
+              "prompt": "Find me a free stock photo of a mountain sunset for my slides."
+            }
+          ]
+        }
+      },
+      "commerce": false,
+      "commerce_description": "Patternful does not sell anything in ChatGPT and links to no checkout. Runs spend the credits already on the user's Patternful account; when they are not enough, the plugin says how many are missing, and credits are added on patternful.ai.",
+      "publication": {
+        "release_notes": "First release: product photos, product videos, UGC ads, mockups, seamless patterns, apparel, graphic design, photo editing, thumbnails, headshots, interior design, voiceovers, music, sound effects, captions and video edits."
+      }
+    }
+  }
+}

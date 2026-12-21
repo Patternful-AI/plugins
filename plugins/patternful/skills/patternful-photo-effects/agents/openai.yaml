@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Photo to Video Effects"
+  short_description: "Turn a photo into a short effect clip"
+  default_prompt: "Use $patternful-photo-effects to turn this photo of my dog into a snow globe clip."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

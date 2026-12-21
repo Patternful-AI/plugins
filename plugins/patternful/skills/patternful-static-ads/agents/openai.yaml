@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Static Ads"
+  short_description: "Image ads and listing images for each placement"
+  default_prompt: "Use $patternful-static-ads to make three 1:1 Instagram ads for my candle with different headlines."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+{
+  "patternful": {
+    "type": "http",
+    "url": "https://patternful.ai/api/mcp"
+  }
+}

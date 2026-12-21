@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Product Mockups"
+  short_description: "Put a design on real product photos"
+  default_prompt: "Use $patternful-mockups to put my design on a tote bag and a mug."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

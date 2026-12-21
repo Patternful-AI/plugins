@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Interior Design"
+  short_description: "Redecorate a room from a photo"
+  default_prompt: "Use $patternful-interior-design to show this living room in a Japandi style."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

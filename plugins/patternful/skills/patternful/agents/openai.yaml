@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — AI Design Studio"
+  short_description: "Images, patterns, mockups, product photos and video"
+  default_prompt: "Use $patternful to choose and run the right Patternful workflow for my request."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

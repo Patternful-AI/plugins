@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Lip Sync"
+  short_description: "Make a portrait speak a line"
+  default_prompt: "Use $patternful-lipsync to make my headshot say this 15-second intro."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

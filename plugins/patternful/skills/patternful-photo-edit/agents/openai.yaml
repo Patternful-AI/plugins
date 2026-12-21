@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Photo Editing"
+  short_description: "Background, light, angle, size and upscaling"
+  default_prompt: "Use $patternful-photo-edit to remove the background from this photo and put it on white at 2000×2000."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

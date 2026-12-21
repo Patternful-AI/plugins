@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Product Photoshoot"
+  short_description: "A set of product photos that read as one shoot"
+  default_prompt: "Use $patternful-product-photoshoot to turn my product photo into five lifestyle shots for my store."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — UGC Ads"
+  short_description: "A creator-style video ad for a product"
+  default_prompt: "Use $patternful-ugc-ad to make a TikTok-style testimonial ad for this serum."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

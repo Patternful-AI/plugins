@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Audio Cleanup"
+  short_description: "Remove background noise, or transcribe speech"
+  default_prompt: "Use $patternful-audio-cleanup to remove the background music from this interview and give me a transcript."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Motion Transfer"
+  short_description: "Make someone in a photo do what a clip does"
+  default_prompt: "Use $patternful-motion-transfer to make the person in this photo do the dance in this clip."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

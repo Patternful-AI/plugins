@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Edit Video"
+  short_description: "Trim, resize, merge, add music or a logo"
+  default_prompt: "Use $patternful-edit-media to trim my clip to the first 20 seconds and add my logo in the corner."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

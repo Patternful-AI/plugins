@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Talking Head"
+  short_description: "Cut, reframe, clean voice and caption a to-camera video"
+  default_prompt: "Use $patternful-polish-video to clean up my selfie video for Instagram."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

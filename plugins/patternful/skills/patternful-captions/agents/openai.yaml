@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Captions"
+  short_description: "Captions that follow the words, burned into a video"
+  default_prompt: "Use $patternful-captions to add bold word-by-word captions to my talking video."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

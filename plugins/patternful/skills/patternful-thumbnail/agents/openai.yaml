@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Thumbnails"
+  short_description: "A YouTube thumbnail or a Reel cover"
+  default_prompt: "Use $patternful-thumbnail to make a YouTube thumbnail with my photo and the words 'I tried it for 30 days'."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

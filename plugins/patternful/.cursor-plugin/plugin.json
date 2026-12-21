@@ -1,0 +1,31 @@
+{
+  "name": "patternful",
+  "displayName": "Patternful",
+  "version": "0.2.0",
+  "description": "Product photos, mockups, seamless patterns, ads and video with AI.",
+  "author": {
+    "name": "Patternful",
+    "email": "support@patternful.ai"
+  },
+  "homepage": "https://patternful.ai",
+  "repository": "https://github.com/Patternful-AI/plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "patternful",
+    "image-generation",
+    "video-generation",
+    "mockups",
+    "seamless-patterns",
+    "product-photography",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "creative-media",
+    "images",
+    "video",
+    "ecommerce",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

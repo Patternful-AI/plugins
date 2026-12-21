@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Budget"
+  short_description: "What a project will cost, before anything runs"
+  default_prompt: "Use $patternful-budget-projects to tell me what a 10-shot video with voiceover would cost."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

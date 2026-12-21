@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Video Generator"
+  short_description: "Generate a short video from a prompt or a still"
+  default_prompt: "Use $patternful-generate-video to animate this photo into a 5-second vertical clip."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Ad Variations"
+  short_description: "Several versions of one ad to test"
+  default_prompt: "Use $patternful-ad-variations to make 4 versions of my skincare ad with different hooks."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

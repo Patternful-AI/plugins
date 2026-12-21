@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Reels"
+  short_description: "A vertical, captioned short from any video"
+  default_prompt: "Use $patternful-create-reels to turn minute 2 to 2:40 of my podcast into a TikTok with captions."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

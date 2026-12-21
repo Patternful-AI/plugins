@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Music"
+  short_description: "Background music from a description"
+  default_prompt: "Use $patternful-generate-music to make 30 seconds of upbeat lo-fi for my product reel."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

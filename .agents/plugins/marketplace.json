@@ -1,0 +1,51 @@
+{
+  "name": "patternful-marketplace",
+  "description": "Patternful for Codex — product photos, mockups, seamless patterns, ads and video",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Patternful"
+  },
+  "plugins": [
+    {
+      "name": "patternful",
+      "source": "./plugins/patternful",
+      "description": "Product photos, mockups, seamless patterns, ads and video with AI.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Patternful"
+      },
+      "repository": "https://github.com/Patternful-AI/plugins",
+      "homepage": "https://patternful.ai",
+      "license": "Apache-2.0",
+      "keywords": [
+        "ai-image-generator",
+        "image-generation",
+        "image-editing",
+        "ai-video-generator",
+        "video-generation",
+        "image-to-video",
+        "product-photography",
+        "product-videos",
+        "ugc-ads",
+        "video-ads",
+        "static-ads",
+        "mockups",
+        "print-on-demand",
+        "seamless-patterns",
+        "surface-pattern-design",
+        "virtual-try-on",
+        "ghost-mannequin",
+        "background-removal",
+        "upscaling",
+        "posters",
+        "logo-design",
+        "thumbnails",
+        "headshots",
+        "interior-design",
+        "ecommerce",
+        "patternful"
+      ],
+      "category": "creative"
+    }
+  ]
+}

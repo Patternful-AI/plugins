@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Avatar"
+  short_description: "Your own AI avatar, with your permission and your look"
+  default_prompt: "Use $patternful-create-avatar to turn my selfies into an avatar I can use in videos."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

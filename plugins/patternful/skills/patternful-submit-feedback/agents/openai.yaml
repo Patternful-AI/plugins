@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Send Feedback"
+  short_description: "Send product feedback to the Patternful team"
+  default_prompt: "Use $patternful-submit-feedback to tell the Patternful team this result had a visible seam."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

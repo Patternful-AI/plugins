@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Apparel & Fashion"
+  short_description: "Try-on, ghost mannequin, close-ups and tee designs"
+  default_prompt: "Use $patternful-apparel to put this dress on a model and make a ghost mannequin shot."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

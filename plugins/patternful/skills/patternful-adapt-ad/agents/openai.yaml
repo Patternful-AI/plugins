@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Adapt Ad"
+  short_description: "One ad reframed for every placement"
+  default_prompt: "Use $patternful-adapt-ad to turn my square ad into Story, feed and YouTube sizes."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

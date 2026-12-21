@@ -1,0 +1,43 @@
+{
+  "name": "patternful",
+  "version": "0.2.0",
+  "description": "Product photos, mockups, seamless patterns, ads and video with AI.",
+  "author": {
+    "name": "Patternful"
+  },
+  "homepage": "https://patternful.ai",
+  "repository": "https://github.com/Patternful-AI/plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ai-image-generator",
+    "image-generation",
+    "image-editing",
+    "ai-video-generator",
+    "video-generation",
+    "image-to-video",
+    "product-photography",
+    "product-videos",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Patternful",
+    "shortDescription": "Product photos, mockups, patterns & video",
+    "longDescription": "Make product photos, mockups, seamless patterns, ads and short videos without leaving your AI assistant. Turn a product photo into a studio packshot, a lifestyle set, a store listing image or a product video ad; put a design on real product mockups; generate seamless repeating patterns for fabric and print-on-demand and finish them print-ready; make UGC-style video ads, posters, logos, thumbnails and headshots; edit photos (background, lighting, camera angle, upscaling). Dozens of image and video models through one account, pay as you go. After adding, open the plugin's Connectors tab and sign in to Patternful.",
+    "developerName": "Patternful",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://patternful.ai",
+    "privacyPolicyURL": "https://patternful.ai/privacy",
+    "termsOfServiceURL": "https://patternful.ai/terms",
+    "defaultPrompt": [
+      "Turn this product photo into five lifestyle shots for my store.",
+      "Make a seamless watercolour lemon pattern for fabric, ready to print.",
+      "Animate this product photo into a 5-second vertical clip."
+    ]
+  }
+}

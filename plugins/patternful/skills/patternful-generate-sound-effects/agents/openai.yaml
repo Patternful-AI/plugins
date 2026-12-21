@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Sound Effects"
+  short_description: "Sound effects from a description"
+  default_prompt: "Use $patternful-generate-sound-effects to make a soft whoosh and a camera shutter click for my video."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

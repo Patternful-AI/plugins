@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Voiceover"
+  short_description: "A script read aloud in a chosen voice"
+  default_prompt: "Use $patternful-generate-voiceover to read this 20-second ad script in a calm, warm female voice."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

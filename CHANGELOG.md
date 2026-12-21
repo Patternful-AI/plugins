@@ -1,0 +1,11 @@
+# Changelog
+
+Versions follow the plugin's manifests (`node scripts/sync-version.mjs <version>` sets them all).
+
+## 0.2.0
+
+The first public release.
+
+- 34 skills: product photos, mockups, seamless patterns, ads, graphic design, photo editing, video, voice, music, sound and video editing.
+- Manifests for Claude, Claude Code, Codex and Cursor, and the ChatGPT directory package in `openai/`.
+- Each skill quotes the price before a run and waits for a yes; in Review mode a run above your approval threshold waits for your go-ahead on Patternful.

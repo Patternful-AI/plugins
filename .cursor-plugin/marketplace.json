@@ -1,0 +1,17 @@
+{
+  "name": "patternful-marketplace",
+  "owner": {
+    "name": "Patternful",
+    "email": "support@patternful.ai"
+  },
+  "metadata": {
+    "description": "Patternful plugins for Cursor"
+  },
+  "plugins": [
+    {
+      "name": "patternful",
+      "source": "plugins/patternful",
+      "description": "Product photos, mockups, seamless patterns, ads and video with AI."
+    }
+  ]
+}
