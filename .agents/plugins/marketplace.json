@@ -10,7 +10,7 @@
       "name": "patternful",
       "source": "./plugins/patternful",
       "description": "Product photos, mockups, seamless patterns, ads and video with AI.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "author": {
         "name": "Patternful"
       },

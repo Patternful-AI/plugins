@@ -2,7 +2,7 @@
   "name": "patternful",
   "displayName": "Patternful: Product Photos, Mockups, Seamless Patterns & Video Ads",
   "description": "Make product photos, mockups, seamless patterns, ads and short videos without leaving your AI assistant. Turn a product photo into a studio packshot, a lifestyle set, a store listing image or a product video ad; put a design on real product mockups; generate seamless repeating patterns for fabric and print-on-demand and finish them print-ready; make UGC-style video ads, posters, logos, thumbnails and headshots; edit photos (background, lighting, camera angle, upscaling). Dozens of image and video models through one account, pay as you go. After adding, open the plugin's Connectors tab and sign in to Patternful.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": {
     "name": "Patternful",
     "email": "support@patternful.ai",

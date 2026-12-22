@@ -2,6 +2,10 @@
 
 Versions follow the plugin's manifests (`node scripts/sync-version.mjs <version>` sets them all).
 
+## 0.2.1
+
+- Results show in the conversation: once a set of runs has finished, the skills call `show_results`, which shows the pictures, clips and sounds as one card with Download. Each result's link is still given too.
+
 ## 0.2.0
 
 The first public release.
