@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Restyle Video"
+  short_description: "A new look, new light or a swapped object"
+  default_prompt: "Use $patternful-restyle-video to turn my 8-second clip into a hand-drawn anime scene."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true

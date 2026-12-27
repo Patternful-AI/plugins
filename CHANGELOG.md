@@ -2,6 +2,10 @@
 
 Versions follow the plugin's manifests (`node scripts/sync-version.mjs <version>` sets them all).
 
+## 0.3.0
+
+- Four skills: restyle a video, swap the person in a video, text behind a person, and a 3D model from pictures.
+
 ## 0.2.1
 
 - Results show in the conversation: once a set of runs has finished, the skills call `show_results`, which shows the pictures, clips and sounds as one card with Download. Each result's link is still given too.

@@ -57,6 +57,10 @@ A request for several kinds of media uses one workflow per part. Each focused sk
 | `patternful-edit-media` | `edit-media` |
 | `patternful-create-reels` | `create-reels` |
 | `patternful-polish-video` | `polish-video` |
+| `patternful-restyle-video` | `restyle-video` |
+| `patternful-swap-characters` | `video-swap` |
+| `patternful-depth-graphics` | `depth-graphics` |
+| `patternful-create-3d-model` | `3d-model` |
 | `patternful-create-character` | `character` |
 | `patternful-create-avatar` | `character` |
 | `patternful-dub-video` | `dub-video` |

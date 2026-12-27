@@ -130,6 +130,10 @@ The **patternful** root skill finds the right workflow and answers account quest
 | `patternful-edit-media` | Trim, resize, merge, add music or a logo, pull frames or audio |
 | `patternful-create-reels` | A vertical, captioned reel cut from any video |
 | `patternful-polish-video` | A to-camera video cut, reframed, cleaned up and captioned |
+| `patternful-restyle-video` | A clip given a new look, new light or a swapped object |
+| `patternful-swap-characters` | The person in a video replaced, with their permission |
+| `patternful-depth-graphics` | A big title set behind the person in a video |
+| `patternful-create-3d-model` | A textured 3D model (GLB) from pictures |
 | `patternful-create-character` | A reusable character kept by name, with a sheet and a voice |
 | `patternful-create-avatar` | Your own avatar (or someone's, with their permission) |
 | `patternful-dub-video` | A video re-voiced in another language |

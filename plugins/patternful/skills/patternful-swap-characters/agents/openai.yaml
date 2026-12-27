@@ -1,0 +1,13 @@
+interface:
+  display_name: "Patternful — Swap Characters"
+  short_description: "The person in a video replaced, moves kept"
+  default_prompt: "Use $patternful-swap-characters to put my mascot Bun into this dance video."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "patternful"
+      description: "Patternful image, video, pattern, mockup, asset and feedback tools"
+      transport: "streamable_http"
+      url: "https://patternful.ai/api/mcp"
+policy:
+  allow_implicit_invocation: true
