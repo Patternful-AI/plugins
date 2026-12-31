@@ -20,7 +20,7 @@ Patternful is an MCP plugin that brings the [Patternful](https://patternful.ai) 
 | **Claude** on the Free plan | Plugins need a paid Claude plan. Add the server as a [custom connector](#any-mcp-client) instead: the tools, without the skills |
 | **Claude Code** | [Two commands](#claude-code) |
 | **ChatGPT** and **Codex** | [The Patternful plugin](#chatgpt-and-codex) |
-| **Cursor** | [The MCP server](#cursor) |
+| **Cursor** | The plugin, from [Cursor's marketplace](https://cursor.com/marketplace/patternful), or [the steps below](#cursor) |
 | **Any other MCP client** | [The server address](#any-mcp-client) |
 
 Install it one way per assistant: a second connection to the same server makes the sign-in fail.
@@ -46,13 +46,19 @@ Install Patternful from the ChatGPT plugin directory once it is listed, and sign
 
 ### Cursor
 
-Add the server in **Cursor Settings → MCP**, or in `~/.cursor/mcp.json`:
+Open **[Patternful in Cursor's marketplace](https://cursor.com/marketplace/patternful)** and press **Add to Cursor**, or run this in a Cursor chat:
+
+```
+/add-plugin patternful
+```
+
+Cursor asks you to sign in the first time it uses a Patternful tool.
+
+To add the tools without the skills, put the server in `~/.cursor/mcp.json` instead:
 
 ```json
 { "mcpServers": { "patternful": { "url": "https://patternful.ai/api/mcp" } } }
 ```
-
-Cursor asks you to sign in the first time it uses a Patternful tool. Once Patternful is in Cursor's marketplace: **Customize → Plugins**, search for **Patternful** and install.
 
 ### Any MCP client
 

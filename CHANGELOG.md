@@ -2,6 +2,10 @@
 
 Versions follow the plugin's manifests (`node scripts/sync-version.mjs <version>` sets them all).
 
+## 0.3.1
+
+- Cursor: the plugin has its logo, and the README installs it from Cursor's marketplace.
+
 ## 0.3.0
 
 - Four skills: restyle a video, swap the person in a video, text behind a person, and a 3D model from pictures.
