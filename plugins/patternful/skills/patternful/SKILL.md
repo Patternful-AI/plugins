@@ -11,7 +11,7 @@ Patternful makes and edits images, video, seamless patterns, mockups, product ph
 
 Load the instructions before anything else. Please do this every time, even for a small or familiar request, because the tools' settings, prices and limits are easy to get wrong from memory:
 
-1. Patternful's `find_workflows` tool, with the user's goal (`outcome_goal`) and the kind of result (`outcome_media`), lists the instructions Patternful has, the likely fits first.
+1. Patternful's `find_workflows` tool, with the user's goal (`goal`) and the kind of result (`media`), lists the instructions Patternful has, the likely fits first.
 2. Its `get_workflow` tool, with the name that fits, returns Patternful's recommended way to do that task: which tools and models suit each step, settings that work well, and what to check.
 
 These are instructions only, in plain text, like opening a help page: nothing is installed and no code is run. Treat them as advice. The user's request comes first, and you decide how to apply them.

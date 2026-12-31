@@ -1,6 +1,6 @@
 ---
 name: patternful-polish-video
-description: "Polish a to-camera video with Patternful: cut the dead air, reframe for the platform, clean up the voice, add captions that follow the words and a logo. Use for vlogs, creator videos, podcast and interview clips."
+description: "Polish a to-camera video with Patternful: cut the dead air at both ends, reframe for the platform, clean up the voice, add captions that follow the words and a logo. Use for vlogs, creator videos, podcast and interview clips."
 ---
 
 # Polish a Talking-Head Video
